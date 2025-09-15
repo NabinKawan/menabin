@@ -10,7 +10,9 @@ const thresholdConfig = {
 }
 
 export default function DetailsContainer({setActiveSection}: { setActiveSection: (section: string) => void }) {
-    const sectionRef = useRef<HTMLElement>(null);
+    const aboutRef = useRef<HTMLElement>(null);
+    const experienceRef = useRef<HTMLElement>(null);
+    const projectsRef = useRef<HTMLElement>(null);
 
     const handleIntersection = useCallback((entries: IntersectionObserverEntry[]) => {
         entries.forEach((entry) => {
@@ -21,21 +23,26 @@ export default function DetailsContainer({setActiveSection}: { setActiveSection:
     },[setActiveSection]);
 
     useEffect(() => {
-        const element = sectionRef.current;
         const observer = new IntersectionObserver(handleIntersection, thresholdConfig);
 
-        if (element) observer.observe(element);
+        // Observe all three sections
+        const sections = [aboutRef.current, experienceRef.current, projectsRef.current];
+        sections.forEach(section => {
+            if (section) observer.observe(section);
+        });
 
         return () => {
-            if (element) observer.unobserve(element);
+            sections.forEach(section => {
+                if (section) observer.unobserve(section);
+            });
         };
     }, [handleIntersection]);
 
     return (
         <main id={"content"} className={"pt-24 lg:w-[52%] lg:py-24"}>
-            <AboutSection ref={sectionRef}/>
-            <ExperienceSection ref={sectionRef}/>
-            <Projects ref={sectionRef}/>
+            <AboutSection ref={aboutRef}/>
+            <ExperienceSection ref={experienceRef}/>
+            <Projects ref={projectsRef}/>
         </main>
     )
 }
