@@ -35,7 +35,7 @@ export default function HomePageContainer() {
                 style={{background: "radial-gradient(circle 600px at 50% 50%, rgba(29,78,216,0.15), transparent 80%)"}}
             />
 
-            <div className={"mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans"}>
+            <div className={"mx-auto max-w-screen-xl px-6 font-sans"}>
                 <div className={"flex justify-between"}>
                     <Overview activeSection={activeSection}/>
                     <DetailsContainer setActiveSection={setActiveSection}/>
