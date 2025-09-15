@@ -28,9 +28,7 @@ const AboutSection = forwardRef<HTMLElement>((props,ref) => {
                     challenges and working on fun personal projects. Beyond coding, I have a deep passion for dancing
                     and immerse myself in reading books and articles on history, which fuel my curiosity and creativity.
                 </p>
-
             </div>
-
         </section>
     )
 });
