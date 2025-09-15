@@ -6,53 +6,31 @@ import LinkIcon from "@/components/icons/link-icon";
 const ProjectsList = [
     {
         name: "Better Collected",
-        desc: ` Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when 
-        an unknown printer took a galley of type and scrambled it to make a type specimen 
-        book. It has survived not only five centuries, but also the leap into electronic 
-        typesetting, remaining essentially unchanged. It was popularised in the 1960s with 
-        the release of Letraset sheets containing Lorem Ipsum passages, and more recently 
-        with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`
+        desc: "Privacy-Friendly Form Builder For Conscious Companies",
+        link: "https://bettercollected.com",
     },
     {
         name: "Anonymize Pro",
-        desc: ` Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when 
-        an unknown printer took a galley of type and scrambled it to make a type specimen 
-        book. It has survived not only five centuries, but also the leap into electronic 
-        typesetting, remaining essentially unchanged. It was popularised in the 1960s with 
-        the release of Letraset sheets containing Lorem Ipsum passages, and more recently 
-        with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`
+        desc: "Secure automated document redaction tool",
+        link: "https://anonymizepro.com/",
     },
     {
         name: "Cardano Mempool",
-        desc: ` Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when 
-        an unknown printer took a galley of type and scrambled it to make a type specimen 
-        book. It has survived not only five centuries, but also the leap into electronic 
-        typesetting, remaining essentially unchanged. It was popularised in the 1960s with 
-        the release of Letraset sheets containing Lorem Ipsum passages, and more recently 
-        with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`
+        desc: "Real-time monitoring and visualization of pending transactions in the Cardano blockchain's mempool",
+        link: "",
     },
     {
         name: "Intrusion detection system in IoT devices",
-        desc: ` Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when 
-        an unknown printer took a galley of type and scrambled it to make a type specimen 
-        book. It has survived not only five centuries, but also the leap into electronic 
-        typesetting, remaining essentially unchanged. It was popularised in the 1960s with 
-        the release of Letraset sheets containing Lorem Ipsum passages, and more recently 
-        with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`
+        desc: "Network layer and application layer intrusion detection in IoT devices",
+        link: "https://github.com/ruppo-912116/Intrusion-detection-system",
     },
     {
         name: "Blockchain Wallet using SRAM PUF",
-        desc: ` Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when 
-        an unknown printer took a galley of type and scrambled it to make a type specimen 
-        book. It has survived not only five centuries, but also the leap into electronic 
-        typesetting, remaining essentially unchanged. It was popularised in the 1960s with 
-        the release of Letraset sheets containing Lorem Ipsum passages, and more recently 
-        with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.`
+        desc: `The SRAM PUF Blockchain Wallet leverages inherent hardware randomness from 
+        Static Random Access Memory (SRAM) startup values as a Physical Unclonable Function (PUF) to generate secure, 
+        unique cryptographic keys for blockchain transactions, enhancing tamper-resistant authentication without storing 
+        sensitive data.`,
+        link: "https://github.com/ruppo-912116/Blockchain-wallet",
     },
 ]
 
@@ -80,14 +58,14 @@ const Projects = forwardRef<HTMLElement>(function ProjectsSection(_, ref) {
                                 <div className={"z-10 sm:order-2 sm:col-span-6"}>
                                     <h3>
                                         <Link
-                                            href={"/"}
+                                            href={project.link}
                                             target={"_blank"}
                                             rel={"noreferrer noopener"}
                                             aria-label={"Build a spotify app"}
                                             className={"inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-teal-300 focus-visible:text-teal-300 group/link text-base"}>
                                     <span
                                         className={"absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"}></span>
-                                            <span>{project.name}<span className={"inline-block"}>App<LinkIcon/></span>
+                                            <span>{project.name}<span className={"inline-block"}><LinkIcon/></span>
                                     </span>
                                         </Link>
                                     </h3>
