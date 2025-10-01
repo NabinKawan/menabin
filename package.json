@@ -1,5 +1,5 @@
 {
-  "name": "britanny-chiang-portfolio-mock",
+  "name": "merupan-portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,7 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "15.4.5",
+    "framer-motion": "^12.23.22",
+    "next": "15.4.7",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
