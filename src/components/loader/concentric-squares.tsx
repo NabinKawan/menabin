@@ -17,8 +17,7 @@ import {motion, Transition} from "framer-motion";
 
 export default function ConcentricSquareLoader({
                                                    size = 160,
-                                                   colors = ["#1f2937", "#374151", "#4b5563", "#9ca3af", "#f97316"],
-                                                   speed = 1.6,
+                                                   colors = ["#1f2937", "#374151", "#4b5563", "#9ca3af", "#f97316"]
                                                }) {
     const sizes = [
         Math.round(size * 0.2),
