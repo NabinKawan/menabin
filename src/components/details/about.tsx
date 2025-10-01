@@ -16,6 +16,12 @@ const AboutSection = forwardRef<HTMLElement>((props,ref) => {
                 </p>
 
                 <p className={"mb-4"}>
+                    Currently, I am working on a CRM system that supports sponsorship management, using Django for
+                    the backend and Next.js for the frontend. In this role, I also provide coding assistance across
+                    the project, ensuring smooth development workflows and high-quality code delivery.
+                </p>
+
+                <p className={"mb-4"}>
                     A significant portion of my work focuses on PDF manipulation, where I have honed my skills in
                     creating seamless document processing systems. During my 4 years and 5 months at <span
                     className={"text-slate-200"}> Sireto Technology</span>,
