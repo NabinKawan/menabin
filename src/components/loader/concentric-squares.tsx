@@ -27,7 +27,7 @@ export default function ConcentricSquareLoader({
         size
     ]
 
-    const transitions:Array<Transition<any>> = [
+    const transitions:Array<Transition> = [
         {
             repeat: Infinity,
             ease: "easeInOut",
