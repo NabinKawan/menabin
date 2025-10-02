@@ -16,6 +16,14 @@ type Experience = {
 
 const Experiences: Experience[] = [
     {
+        date: "August 2025 - Present",
+        position: "Full stack software developer",
+        company: "S****a",
+        url: "/",
+        desc: `Building CRM system that supports sponsorship management`,
+        technologies: ["Nextjs", "Django", "Postgres","Docker"],
+    },
+    {
         date: "April 2022 - August 2025",
         position: "Senior software developer",
         company: "Sireto",
