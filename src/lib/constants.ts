@@ -4,11 +4,8 @@ export const PROJECTS_LIST: Project[] = [
   {
     name: "Better Collected",
     desc: "Privacy-Friendly Form Builder For Conscious Companies",
-    additionalDesc: `
-- **Implemented** a powerful form builder for user growth from 100 → 1,000
-- Introduced user **consent management**, enhancing trust and compliance
-- Developed a **workspace system** for organizing forms and responses
-`,
+    additionalDesc:
+      "Built with React and TypeScript, this project allows companies to create forms without tracking users' data, fully GDPR compliant.",
     image: "/images/bettercollected.png",
     hyperlink: "/projects/better-collected",
     link: "https://bettercollected.com/",
